@@ -25,3 +25,9 @@ npm run build
 
 The product data is currently defined in `app.jsx`; no API or database is
 required.
+
+
+DASHBOAR/OUTPUT:
+<img width="985" height="619" alt="image" src="https://github.com/user-attachments/assets/4ec0dfda-0ae5-45e5-883a-efa0f9e70fad" />
+
+
