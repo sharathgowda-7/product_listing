@@ -1,1 +1,27 @@
-# product_listing
+# Product Listing
+
+A responsive React product listing page with live product-name search, category
+filtering, and a message when no products match.
+
+## Requirements
+
+- Node.js 20.19+ (or 22.12+)
+- npm
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite in your browser.
+
+## Build
+
+```bash
+npm run build
+```
+
+The product data is currently defined in `app.jsx`; no API or database is
+required.
